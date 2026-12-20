@@ -84,7 +84,7 @@ def render(data):
     recent = '## 最近合并\n\n' + table(prs[:8])
     recent += f'\n\n<details>\n<summary>展开全部 {len(prs)} 个已合并 PR</summary>\n\n' + table(by_stars) + '\n\n</details>\n\n'
     recent += '<details>\n<summary>数据与贡献说明</summary>\n\n'
-    recent += f'每日北京时间 11:23 由 GitHub Actions 自动核实，最近一次数据变更为 {data["verified_at"]}。数据未变时不追加提交。'
+    recent += f'每日北京时间 11:23 由 GitHub Actions 自动核实，最近一次数据变更为 {data["verified_at"]}。统计数据未变时保留数据变更日期，每次成功核实都会更新主页刷新时间。'
     recent += f'查询为 `{data["scope"]}`，逐仓库核实计数。按账号命名空间排除本人名下仓库，组织归属未经判定。Stars 反映仓库关注度，行数为 PR 差异总量。类型依据 PR 标题及文档仓库分类。代表性修复根据原 PR 说明整理，部分贡献使用 AI 辅助实现与验证。\n\n[查看刷新记录](https://github.com/embrace897/embrace897/actions/workflows/update-contributions.yml)\n\n</details>'
     files = {'assets/refit-stats.svg': svg(125, stats, f'{len(prs)} public merged PRs across {len(repos)} repositories'),
              'assets/refit-chart.svg': svg(height, chart, '公开贡献分布与月度合并趋势')}
