@@ -86,7 +86,7 @@ def replace_section(readme, name, content):
     return readme[:start] + '\n' + content.strip() + '\n' + readme[finish:]
 
 
-def update(root, data):
+def update(root, data, refreshed_at=None):
     if data['username'] != USERNAME or data['visibility'] != 'public' or data['scope'] != QUERY:
         raise ValueError('Snapshot scope mismatch')
     if data['total'] != len(data['prs']) or sum(r['count'] for r in data['repos']) != data['total']:
@@ -100,6 +100,16 @@ def update(root, data):
     if comparable != {k: v for k, v in data.items() if k != 'verified_at'}:
         data['verified_at'] = datetime.now(TZ).date().isoformat()
     files, sections = render(data)
+    refreshed_at = refreshed_at or datetime.now(TZ)
+    workflow_url = 'https://github.com/embrace897/embrace897/actions/workflows/update-contributions.yml'
+    run_id = os.environ.get('GITHUB_RUN_ID', '')
+    run_url = f'https://github.com/embrace897/embrace897/actions/runs/{run_id}' if run_id.isdigit() else workflow_url
+    stamp = refreshed_at.astimezone(TZ).strftime('%Y-%m-%d %H:%M:%S')
+    sections['REFRESH'] = (
+        f'[![每日自动刷新]({workflow_url}/badge.svg?branch=main)]({workflow_url})\n\n'
+        f'最近刷新（北京时间）：**{stamp}** · [查看本次运行]({run_url})\n\n'
+        f'最近数据变更：**{data["verified_at"]}** · 计划每天 **11:23** 自动核实'
+    )
     for name, content in sections.items():
         readme = replace_section(readme, name, content)
     files['README.md'] = readme
