@@ -4,7 +4,9 @@
 <!-- REFRESH:BEGIN -->
 [![每日自动刷新](https://github.com/embrace897/embrace897/actions/workflows/update-contributions.yml/badge.svg?branch=main)](https://github.com/embrace897/embrace897/actions/workflows/update-contributions.yml)
 
-最近刷新时间正在核实，完成后自动显示北京时间。
+最近刷新（北京时间）：**2026-12-20 13:34:44** · [查看本次运行](https://github.com/embrace897/embrace897/actions/runs/50586571729)
+
+最近数据变更：**2026-12-20** · 计划每天 **11:23** 自动核实
 <!-- REFRESH:END -->
 
 [公开贡献](#公开贡献) · [代表性修复](#代表性修复) · [最近合并](#最近合并) · [学习记录](./docs/software-engineering-reflection.md)
@@ -101,7 +103,7 @@ Durable 示例中的线程读取卡住时，会阻塞历史加载。为单次读
 <details>
 <summary>数据与贡献说明</summary>
 
-每日北京时间 11:23 由 GitHub Actions 自动核实，最近一次数据变更为 2026-12-20。数据未变时不追加提交。查询为 `is:pr is:merged is:public author:embrace897 -user:embrace897`，逐仓库核实计数。按账号命名空间排除本人名下仓库，组织归属未经判定。Stars 反映仓库关注度，行数为 PR 差异总量。类型依据 PR 标题及文档仓库分类。代表性修复根据原 PR 说明整理，部分贡献使用 AI 辅助实现与验证。
+每日北京时间 11:23 由 GitHub Actions 自动核实，最近一次数据变更为 2026-12-20。统计数据未变时保留数据变更日期，每次成功核实都会更新主页刷新时间。查询为 `is:pr is:merged is:public author:embrace897 -user:embrace897`，逐仓库核实计数。按账号命名空间排除本人名下仓库，组织归属未经判定。Stars 反映仓库关注度，行数为 PR 差异总量。类型依据 PR 标题及文档仓库分类。代表性修复根据原 PR 说明整理，部分贡献使用 AI 辅助实现与验证。
 
 [查看刷新记录](https://github.com/embrace897/embrace897/actions/workflows/update-contributions.yml)
 
