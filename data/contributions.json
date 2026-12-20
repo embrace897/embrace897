@@ -1,0 +1,343 @@
+{
+  "username": "embrace897",
+  "visibility": "public",
+  "scope": "is:pr is:merged is:public author:embrace897 -user:embrace897",
+  "total": 33,
+  "repos": [
+    {
+      "name": "Pactlane/monorepo",
+      "count": 1,
+      "stars": 0
+    },
+    {
+      "name": "Tencent/teamai-cli",
+      "count": 11,
+      "stars": 6086
+    },
+    {
+      "name": "ThalzeronLabs/ai-agent-starter",
+      "count": 5,
+      "stars": 0
+    },
+    {
+      "name": "assistant-ui/assistant-ui",
+      "count": 5,
+      "stars": 13691
+    },
+    {
+      "name": "langgenius/dify-official-plugins",
+      "count": 7,
+      "stars": 646
+    },
+    {
+      "name": "microsoft/vscode-docs",
+      "count": 1,
+      "stars": 6727
+    },
+    {
+      "name": "openclaw/cookbook",
+      "count": 3,
+      "stars": 39
+    }
+  ],
+  "prs": [
+    {
+      "repo": "Pactlane/monorepo",
+      "title": "feat(web): add skip-to-content link",
+      "url": "https://github.com/Pactlane/monorepo/pull/205",
+      "merged_at": "2026-11-15T21:14:13Z",
+      "additions": 7,
+      "deletions": 1,
+      "files": 1
+    },
+    {
+      "repo": "Tencent/teamai-cli",
+      "title": "fix(lint): resolve family facts imports on Windows",
+      "url": "https://github.com/Tencent/teamai-cli/pull/1927",
+      "merged_at": "2026-12-10T14:01:13Z",
+      "additions": 8,
+      "deletions": 3,
+      "files": 1
+    },
+    {
+      "repo": "Tencent/teamai-cli",
+      "title": "test(hooks): resolve Git Bash for linked-worktree checks on Windows",
+      "url": "https://github.com/Tencent/teamai-cli/pull/1928",
+      "merged_at": "2026-12-10T14:01:41Z",
+      "additions": 7,
+      "deletions": 3,
+      "files": 1
+    },
+    {
+      "repo": "Tencent/teamai-cli",
+      "title": "fix(push): preserve FETCH_HEAD when refreshing a self-mode checkout",
+      "url": "https://github.com/Tencent/teamai-cli/pull/1936",
+      "merged_at": "2026-11-27T01:27:21Z",
+      "additions": 21,
+      "deletions": 12,
+      "files": 3
+    },
+    {
+      "repo": "Tencent/teamai-cli",
+      "title": "fix(session): validate the search result limit",
+      "url": "https://github.com/Tencent/teamai-cli/pull/2029",
+      "merged_at": "2026-11-30T10:25:06Z",
+      "additions": 19,
+      "deletions": 2,
+      "files": 2
+    },
+    {
+      "repo": "Tencent/teamai-cli",
+      "title": "test(dashboard): cover the Git read deadline on Windows",
+      "url": "https://github.com/Tencent/teamai-cli/pull/2030",
+      "merged_at": "2026-11-30T10:27:04Z",
+      "additions": 26,
+      "deletions": 1,
+      "files": 1
+    },
+    {
+      "repo": "Tencent/teamai-cli",
+      "title": "test(config): cover atomic config replacement failure",
+      "url": "https://github.com/Tencent/teamai-cli/pull/2031",
+      "merged_at": "2026-11-26T01:33:59Z",
+      "additions": 10,
+      "deletions": 0,
+      "files": 1
+    },
+    {
+      "repo": "Tencent/teamai-cli",
+      "title": "test(session): cover publication record replacement failures",
+      "url": "https://github.com/Tencent/teamai-cli/pull/2116",
+      "merged_at": "2026-12-10T14:08:37Z",
+      "additions": 35,
+      "deletions": 1,
+      "files": 1
+    },
+    {
+      "repo": "Tencent/teamai-cli",
+      "title": "test(fs): cover atomic JSON replacement failure and retry",
+      "url": "https://github.com/Tencent/teamai-cli/pull/2117",
+      "merged_at": "2026-12-10T14:09:04Z",
+      "additions": 40,
+      "deletions": 0,
+      "files": 1
+    },
+    {
+      "repo": "Tencent/teamai-cli",
+      "title": "test(knowledge): cover lock contention and fetch failure recovery",
+      "url": "https://github.com/Tencent/teamai-cli/pull/2118",
+      "merged_at": "2026-12-10T14:09:30Z",
+      "additions": 46,
+      "deletions": 0,
+      "files": 1
+    },
+    {
+      "repo": "Tencent/teamai-cli",
+      "title": "fix(session): ignore malformed publication records",
+      "url": "https://github.com/Tencent/teamai-cli/pull/2245",
+      "merged_at": "2026-12-13T09:17:35Z",
+      "additions": 57,
+      "deletions": 5,
+      "files": 3
+    },
+    {
+      "repo": "Tencent/teamai-cli",
+      "title": "fix(codebase): report invalid manifest scan timestamps",
+      "url": "https://github.com/Tencent/teamai-cli/pull/2246",
+      "merged_at": "2026-12-10T14:15:04Z",
+      "additions": 41,
+      "deletions": 3,
+      "files": 2
+    },
+    {
+      "repo": "ThalzeronLabs/ai-agent-starter",
+      "title": "feat: expose chunk size in all CLI entry points",
+      "url": "https://github.com/ThalzeronLabs/ai-agent-starter/pull/10",
+      "merged_at": "2026-11-02T15:51:02Z",
+      "additions": 57,
+      "deletions": 3,
+      "files": 6
+    },
+    {
+      "repo": "ThalzeronLabs/ai-agent-starter",
+      "title": "feat: cache chunk embeddings between index builds",
+      "url": "https://github.com/ThalzeronLabs/ai-agent-starter/pull/11",
+      "merged_at": "2026-11-02T15:52:19Z",
+      "additions": 87,
+      "deletions": 1,
+      "files": 3
+    },
+    {
+      "repo": "ThalzeronLabs/ai-agent-starter",
+      "title": "fix: return no passages for non-positive search limits",
+      "url": "https://github.com/ThalzeronLabs/ai-agent-starter/pull/12",
+      "merged_at": "2026-11-02T15:45:57Z",
+      "additions": 14,
+      "deletions": 1,
+      "files": 4
+    },
+    {
+      "repo": "ThalzeronLabs/ai-agent-starter",
+      "title": "fix: reject mismatched embedding dimensions during search",
+      "url": "https://github.com/ThalzeronLabs/ai-agent-starter/pull/13",
+      "merged_at": "2026-11-02T15:47:35Z",
+      "additions": 12,
+      "deletions": 0,
+      "files": 3
+    },
+    {
+      "repo": "ThalzeronLabs/ai-agent-starter",
+      "title": "feat: filter evaluation cases and print Markdown reports",
+      "url": "https://github.com/ThalzeronLabs/ai-agent-starter/pull/9",
+      "merged_at": "2026-11-02T15:49:04Z",
+      "additions": 41,
+      "deletions": 4,
+      "files": 3
+    },
+    {
+      "repo": "assistant-ui/assistant-ui",
+      "title": "fix(core): prunes settled entries and logs poll failures",
+      "url": "https://github.com/assistant-ui/assistant-ui/pull/11325",
+      "merged_at": "2026-12-15T03:29:11Z",
+      "additions": 172,
+      "deletions": 20,
+      "files": 3
+    },
+    {
+      "repo": "assistant-ui/assistant-ui",
+      "title": "fix(core): marks aged cloud runs stale after paging",
+      "url": "https://github.com/assistant-ui/assistant-ui/pull/11333",
+      "merged_at": "2026-12-15T03:49:05Z",
+      "additions": 259,
+      "deletions": 14,
+      "files": 5
+    },
+    {
+      "repo": "assistant-ui/assistant-ui",
+      "title": "fix(with-pydantic-ai-durable): maps token failures to HTTP errors",
+      "url": "https://github.com/assistant-ui/assistant-ui/pull/11338",
+      "merged_at": "2026-12-17T02:30:22Z",
+      "additions": 150,
+      "deletions": 18,
+      "files": 4
+    },
+    {
+      "repo": "assistant-ui/assistant-ui",
+      "title": "fix(with-pydantic-ai-durable): binds leases and guards fake Cloud errors",
+      "url": "https://github.com/assistant-ui/assistant-ui/pull/11343",
+      "merged_at": "2026-12-17T02:30:28Z",
+      "additions": 53,
+      "deletions": 24,
+      "files": 1
+    },
+    {
+      "repo": "assistant-ui/assistant-ui",
+      "title": "fix(with-pydantic-ai-durable): durable reads time out and retry",
+      "url": "https://github.com/assistant-ui/assistant-ui/pull/11355",
+      "merged_at": "2026-12-17T02:21:38Z",
+      "additions": 145,
+      "deletions": 9,
+      "files": 3
+    },
+    {
+      "repo": "langgenius/dify-official-plugins",
+      "title": "fix(openai_api_compatible): restore structured output capability",
+      "url": "https://github.com/langgenius/dify-official-plugins/pull/4146",
+      "merged_at": "2026-11-10T15:44:04Z",
+      "additions": 119,
+      "deletions": 22,
+      "files": 4
+    },
+    {
+      "repo": "langgenius/dify-official-plugins",
+      "title": "fix(json_process): honor disabled path creation in JSON Insert",
+      "url": "https://github.com/langgenius/dify-official-plugins/pull/4198",
+      "merged_at": "2026-11-10T15:14:39Z",
+      "additions": 39,
+      "deletions": 2,
+      "files": 3
+    },
+    {
+      "repo": "langgenius/dify-official-plugins",
+      "title": "fix(json_process): retain values in newly created array paths",
+      "url": "https://github.com/langgenius/dify-official-plugins/pull/4200",
+      "merged_at": "2026-11-10T15:21:37Z",
+      "additions": 33,
+      "deletions": 1,
+      "files": 3
+    },
+    {
+      "repo": "langgenius/dify-official-plugins",
+      "title": "fix(json_process): retain scalar root updates in JSON Insert",
+      "url": "https://github.com/langgenius/dify-official-plugins/pull/4201",
+      "merged_at": "2026-11-10T15:27:19Z",
+      "additions": 31,
+      "deletions": 2,
+      "files": 3
+    },
+    {
+      "repo": "langgenius/dify-official-plugins",
+      "title": "fix(general_chunk): preserve Unicode fixed separators",
+      "url": "https://github.com/langgenius/dify-official-plugins/pull/4204",
+      "merged_at": "2026-11-10T15:42:00Z",
+      "additions": 23,
+      "deletions": 2,
+      "files": 3
+    },
+    {
+      "repo": "langgenius/dify-official-plugins",
+      "title": "fix(openai): reuse LLM clients without interrupting active streams",
+      "url": "https://github.com/langgenius/dify-official-plugins/pull/4385",
+      "merged_at": "2026-12-13T08:47:18Z",
+      "additions": 461,
+      "deletions": 7,
+      "files": 9
+    },
+    {
+      "repo": "langgenius/dify-official-plugins",
+      "title": "fix(chart): stop on empty data and handle invalid numeric input",
+      "url": "https://github.com/langgenius/dify-official-plugins/pull/4478",
+      "merged_at": "2026-12-18T03:12:50Z",
+      "additions": 99,
+      "deletions": 19,
+      "files": 5
+    },
+    {
+      "repo": "microsoft/vscode-docs",
+      "title": "Fix typo in subsessions release notes",
+      "url": "https://github.com/microsoft/vscode-docs/pull/10541",
+      "merged_at": "2026-10-29T10:32:32Z",
+      "additions": 1,
+      "deletions": 1,
+      "files": 1
+    },
+    {
+      "repo": "openclaw/cookbook",
+      "title": "fix: handle circular arrays in example output redaction",
+      "url": "https://github.com/openclaw/cookbook/pull/22",
+      "merged_at": "2026-11-05T14:54:51Z",
+      "additions": 382,
+      "deletions": 363,
+      "files": 13
+    },
+    {
+      "repo": "openclaw/cookbook",
+      "title": "fix: preserve prompt text in pnpm example commands",
+      "url": "https://github.com/openclaw/cookbook/pull/24",
+      "merged_at": "2026-11-14T09:02:20Z",
+      "additions": 19,
+      "deletions": 17,
+      "files": 8
+    },
+    {
+      "repo": "openclaw/cookbook",
+      "title": "fix(workbench): show run request failures",
+      "url": "https://github.com/openclaw/cookbook/pull/26",
+      "merged_at": "2026-11-21T02:16:31Z",
+      "additions": 457,
+      "deletions": 179,
+      "files": 10
+    }
+  ],
+  "verified_at": "2026-12-20"
+}
