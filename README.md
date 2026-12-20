@@ -1,6 +1,12 @@
 <div align="center">
 <img src="./assets/refit-hero.svg" width="100%" alt="embrace897 — AI Agent 开源贡献主页" />
 
+<!-- REFRESH:BEGIN -->
+[![每日自动刷新](https://github.com/embrace897/embrace897/actions/workflows/update-contributions.yml/badge.svg?branch=main)](https://github.com/embrace897/embrace897/actions/workflows/update-contributions.yml)
+
+最近刷新时间正在核实，完成后自动显示北京时间。
+<!-- REFRESH:END -->
+
 [公开贡献](#公开贡献) · [代表性修复](#代表性修复) · [最近合并](#最近合并) · [学习记录](./docs/software-engineering-reflection.md)
 
 <img src="./assets/refit-stats.svg" width="100%" alt="每日核实的公开已合并 PR 与仓库统计" />
