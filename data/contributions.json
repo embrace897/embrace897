@@ -2,7 +2,7 @@
   "username": "embrace897",
   "visibility": "public",
   "scope": "is:pr is:merged is:public author:embrace897 -user:embrace897",
-  "total": 33,
+  "total": 36,
   "repos": [
     {
       "name": "Pactlane/monorepo",
@@ -12,7 +12,7 @@
     {
       "name": "Tencent/teamai-cli",
       "count": 11,
-      "stars": 6092
+      "stars": 6096
     },
     {
       "name": "ThalzeronLabs/ai-agent-starter",
@@ -21,13 +21,13 @@
     },
     {
       "name": "assistant-ui/assistant-ui",
-      "count": 5,
-      "stars": 13710
+      "count": 6,
+      "stars": 13727
     },
     {
       "name": "langgenius/dify-official-plugins",
-      "count": 7,
-      "stars": 647
+      "count": 9,
+      "stars": 645
     },
     {
       "name": "microsoft/vscode-docs",
@@ -240,6 +240,15 @@
       "files": 3
     },
     {
+      "repo": "assistant-ui/assistant-ui",
+      "title": "fix(react-pi): run shutdown handlers before session disposal",
+      "url": "https://github.com/assistant-ui/assistant-ui/pull/11521",
+      "merged_at": "2026-12-22T04:41:06Z",
+      "additions": 403,
+      "deletions": 50,
+      "files": 4
+    },
+    {
       "repo": "langgenius/dify-official-plugins",
       "title": "fix(openai_api_compatible): restore structured output capability",
       "url": "https://github.com/langgenius/dify-official-plugins/pull/4146",
@@ -295,11 +304,29 @@
     },
     {
       "repo": "langgenius/dify-official-plugins",
+      "title": "fix(bedrock): guard predefined Claude 4.6+ prefill and forward json_schema",
+      "url": "https://github.com/langgenius/dify-official-plugins/pull/4446",
+      "merged_at": "2026-12-22T03:22:44Z",
+      "additions": 315,
+      "deletions": 170,
+      "files": 4
+    },
+    {
+      "repo": "langgenius/dify-official-plugins",
       "title": "fix(chart): stop on empty data and handle invalid numeric input",
       "url": "https://github.com/langgenius/dify-official-plugins/pull/4478",
       "merged_at": "2026-12-18T03:12:50Z",
       "additions": 99,
       "deletions": 19,
+      "files": 5
+    },
+    {
+      "repo": "langgenius/dify-official-plugins",
+      "title": "fix(bedrock): avoid empty think tags and strip think blocks in Converse history",
+      "url": "https://github.com/langgenius/dify-official-plugins/pull/4492",
+      "merged_at": "2026-12-22T03:51:04Z",
+      "additions": 297,
+      "deletions": 92,
       "files": 5
     },
     {
@@ -339,5 +366,5 @@
       "files": 10
     }
   ],
-  "verified_at": "2026-12-21"
+  "verified_at": "2026-12-22"
 }
