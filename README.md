@@ -4,9 +4,9 @@
 <!-- REFRESH:BEGIN -->
 [![每日自动刷新](https://github.com/embrace897/embrace897/actions/workflows/update-contributions.yml/badge.svg?branch=main)](https://github.com/embrace897/embrace897/actions/workflows/update-contributions.yml)
 
-最近刷新（北京时间）：**2026-12-22 18:28:03** · [查看本次运行](https://github.com/embrace897/embrace897/actions/runs/51033958986)
+最近刷新（北京时间）：**2026-12-23 18:24:07** · [查看本次运行](https://github.com/embrace897/embrace897/actions/runs/51308579352)
 
-最近数据变更：**2026-12-22** · 计划每天 **11:23** 自动核实
+最近数据变更：**2026-12-23** · 计划每天 **11:23** 自动核实
 <!-- REFRESH:END -->
 
 [公开贡献](#公开贡献) · [代表性修复](#代表性修复) · [最近合并](#最近合并) · [学习记录](./docs/software-engineering-reflection.md)
@@ -22,9 +22,9 @@
 
 | 仓库 | 已合并 PR | 仓库 Stars |
 | --- | ---: | ---: |
-| [assistant-ui/assistant-ui](https://github.com/assistant-ui/assistant-ui) | 6 | 13,727 |
+| [assistant-ui/assistant-ui](https://github.com/assistant-ui/assistant-ui) | 8 | 13,744 |
 | [microsoft/vscode-docs](https://github.com/microsoft/vscode-docs) | 1 | 6,727 |
-| [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | 11 | 6,096 |
+| [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | 11 | 6,099 |
 | [langgenius/dify-official-plugins](https://github.com/langgenius/dify-official-plugins) | 9 | 645 |
 | [openclaw/cookbook](https://github.com/openclaw/cookbook) | 3 | 39 |
 | [Pactlane/monorepo](https://github.com/Pactlane/monorepo) | 1 | 0 |
@@ -50,17 +50,17 @@ Durable 示例中的线程读取卡住时，会阻塞历史加载。为单次读
 
 | 合并（UTC+8） | 仓库 | PR | 类型 | 增 / 删 | 文件 |
 | --- | --- | --- | --- | ---: | ---: |
+| 2026-12-23 | assistant-ui/assistant-ui | [#11556 · fix(react-pi): prevents orphan dialog events and unsafe timeouts](https://github.com/assistant-ui/assistant-ui/pull/11556) | `修复` | +91 / −12 | 4 |
+| 2026-12-23 | assistant-ui/assistant-ui | [#11569 · fix(react-pi): clears reconnect timers on stream close](https://github.com/assistant-ui/assistant-ui/pull/11569) | `修复` | +92 / −4 | 3 |
 | 2026-12-22 | assistant-ui/assistant-ui | [#11521 · fix(react-pi): run shutdown handlers before session disposal](https://github.com/assistant-ui/assistant-ui/pull/11521) | `修复` | +403 / −50 | 4 |
 | 2026-12-22 | langgenius/dify-official-plugins | [#4492 · fix(bedrock): avoid empty think tags and strip think blocks in Converse history](https://github.com/langgenius/dify-official-plugins/pull/4492) | `修复` | +297 / −92 | 5 |
 | 2026-12-22 | langgenius/dify-official-plugins | [#4446 · fix(bedrock): guard predefined Claude 4.6+ prefill and forward json_schema](https://github.com/langgenius/dify-official-plugins/pull/4446) | `修复` | +315 / −170 | 4 |
 | 2026-12-18 | langgenius/dify-official-plugins | [#4478 · fix(chart): stop on empty data and handle invalid numeric input](https://github.com/langgenius/dify-official-plugins/pull/4478) | `修复` | +99 / −19 | 5 |
 | 2026-12-17 | assistant-ui/assistant-ui | [#11343 · fix(with-pydantic-ai-durable): binds leases and guards fake Cloud errors](https://github.com/assistant-ui/assistant-ui/pull/11343) | `修复` | +53 / −24 | 1 |
 | 2026-12-17 | assistant-ui/assistant-ui | [#11338 · fix(with-pydantic-ai-durable): maps token failures to HTTP errors](https://github.com/assistant-ui/assistant-ui/pull/11338) | `修复` | +150 / −18 | 4 |
-| 2026-12-17 | assistant-ui/assistant-ui | [#11355 · fix(with-pydantic-ai-durable): durable reads time out and retry](https://github.com/assistant-ui/assistant-ui/pull/11355) | `修复` | +145 / −9 | 3 |
-| 2026-12-15 | assistant-ui/assistant-ui | [#11333 · fix(core): marks aged cloud runs stale after paging](https://github.com/assistant-ui/assistant-ui/pull/11333) | `修复` | +259 / −14 | 5 |
 
 <details>
-<summary>展开全部 36 个已合并 PR</summary>
+<summary>展开全部 38 个已合并 PR</summary>
 
 | 合并（UTC+8） | 仓库 | PR | 类型 | 增 / 删 | 文件 |
 | --- | --- | --- | --- | ---: | ---: |
@@ -70,6 +70,8 @@ Durable 示例中的线程读取卡住时，会阻塞历史加载。为单次读
 | 2026-12-17 | assistant-ui/assistant-ui | [#11338 · fix(with-pydantic-ai-durable): maps token failures to HTTP errors](https://github.com/assistant-ui/assistant-ui/pull/11338) | `修复` | +150 / −18 | 4 |
 | 2026-12-17 | assistant-ui/assistant-ui | [#11343 · fix(with-pydantic-ai-durable): binds leases and guards fake Cloud errors](https://github.com/assistant-ui/assistant-ui/pull/11343) | `修复` | +53 / −24 | 1 |
 | 2026-12-22 | assistant-ui/assistant-ui | [#11521 · fix(react-pi): run shutdown handlers before session disposal](https://github.com/assistant-ui/assistant-ui/pull/11521) | `修复` | +403 / −50 | 4 |
+| 2026-12-23 | assistant-ui/assistant-ui | [#11569 · fix(react-pi): clears reconnect timers on stream close](https://github.com/assistant-ui/assistant-ui/pull/11569) | `修复` | +92 / −4 | 3 |
+| 2026-12-23 | assistant-ui/assistant-ui | [#11556 · fix(react-pi): prevents orphan dialog events and unsafe timeouts](https://github.com/assistant-ui/assistant-ui/pull/11556) | `修复` | +91 / −12 | 4 |
 | 2026-10-29 | microsoft/vscode-docs | [#10541 · Fix typo in subsessions release notes](https://github.com/microsoft/vscode-docs/pull/10541) | `文档` | +1 / −1 | 1 |
 | 2026-11-26 | Tencent/teamai-cli | [#2031 · test(config): cover atomic config replacement failure](https://github.com/Tencent/teamai-cli/pull/2031) | `测试` | +10 / −0 | 1 |
 | 2026-11-27 | Tencent/teamai-cli | [#1936 · fix(push): preserve FETCH_HEAD when refreshing a self-mode checkout](https://github.com/Tencent/teamai-cli/pull/1936) | `修复` | +21 / −12 | 3 |
@@ -106,7 +108,7 @@ Durable 示例中的线程读取卡住时，会阻塞历史加载。为单次读
 <details>
 <summary>数据与贡献说明</summary>
 
-每日北京时间 11:23 由 GitHub Actions 自动核实，最近一次数据变更为 2026-12-22。统计数据未变时保留数据变更日期，每次成功核实都会更新主页刷新时间。查询为 `is:pr is:merged is:public author:embrace897 -user:embrace897`，逐仓库核实计数。按账号命名空间排除本人名下仓库，组织归属未经判定。Stars 反映仓库关注度，行数为 PR 差异总量。类型依据 PR 标题及文档仓库分类。代表性修复根据原 PR 说明整理，部分贡献使用 AI 辅助实现与验证。
+每日北京时间 11:23 由 GitHub Actions 自动核实，最近一次数据变更为 2026-12-23。统计数据未变时保留数据变更日期，每次成功核实都会更新主页刷新时间。查询为 `is:pr is:merged is:public author:embrace897 -user:embrace897`，逐仓库核实计数。按账号命名空间排除本人名下仓库，组织归属未经判定。Stars 反映仓库关注度，行数为 PR 差异总量。类型依据 PR 标题及文档仓库分类。代表性修复根据原 PR 说明整理，部分贡献使用 AI 辅助实现与验证。
 
 [查看刷新记录](https://github.com/embrace897/embrace897/actions/workflows/update-contributions.yml)
 
