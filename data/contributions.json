@@ -12,7 +12,7 @@
     {
       "name": "Tencent/teamai-cli",
       "count": 11,
-      "stars": 6099
+      "stars": 6101
     },
     {
       "name": "ThalzeronLabs/ai-agent-starter",
@@ -22,12 +22,12 @@
     {
       "name": "assistant-ui/assistant-ui",
       "count": 8,
-      "stars": 13744
+      "stars": 13756
     },
     {
       "name": "langgenius/dify-official-plugins",
       "count": 9,
-      "stars": 645
+      "stars": 646
     },
     {
       "name": "microsoft/vscode-docs",
@@ -37,7 +37,7 @@
     {
       "name": "openclaw/cookbook",
       "count": 3,
-      "stars": 39
+      "stars": 40
     }
   ],
   "prs": [
@@ -384,5 +384,5 @@
       "files": 10
     }
   ],
-  "verified_at": "2026-12-23"
+  "verified_at": "2026-12-24"
 }
