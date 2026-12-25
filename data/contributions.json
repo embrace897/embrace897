@@ -2,7 +2,7 @@
   "username": "embrace897",
   "visibility": "public",
   "scope": "is:pr is:merged is:public author:embrace897 -user:embrace897",
-  "total": 38,
+  "total": 39,
   "repos": [
     {
       "name": "Pactlane/monorepo",
@@ -12,7 +12,7 @@
     {
       "name": "Tencent/teamai-cli",
       "count": 11,
-      "stars": 6101
+      "stars": 6105
     },
     {
       "name": "ThalzeronLabs/ai-agent-starter",
@@ -21,8 +21,8 @@
     },
     {
       "name": "assistant-ui/assistant-ui",
-      "count": 8,
-      "stars": 13756
+      "count": 9,
+      "stars": 13769
     },
     {
       "name": "langgenius/dify-official-plugins",
@@ -32,7 +32,7 @@
     {
       "name": "microsoft/vscode-docs",
       "count": 1,
-      "stars": 6727
+      "stars": 6728
     },
     {
       "name": "openclaw/cookbook",
@@ -267,6 +267,15 @@
       "files": 3
     },
     {
+      "repo": "assistant-ui/assistant-ui",
+      "title": "fix(react-langgraph): consumes removals across updates and history",
+      "url": "https://github.com/assistant-ui/assistant-ui/pull/11632",
+      "merged_at": "2026-12-25T06:20:59Z",
+      "additions": 448,
+      "deletions": 54,
+      "files": 5
+    },
+    {
       "repo": "langgenius/dify-official-plugins",
       "title": "fix(openai_api_compatible): restore structured output capability",
       "url": "https://github.com/langgenius/dify-official-plugins/pull/4146",
@@ -384,5 +393,5 @@
       "files": 10
     }
   ],
-  "verified_at": "2026-12-24"
+  "verified_at": "2026-12-25"
 }
