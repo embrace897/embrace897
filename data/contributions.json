@@ -22,7 +22,7 @@
     {
       "name": "assistant-ui/assistant-ui",
       "count": 9,
-      "stars": 13769
+      "stars": 13784
     },
     {
       "name": "langgenius/dify-official-plugins",
@@ -393,5 +393,5 @@
       "files": 10
     }
   ],
-  "verified_at": "2026-12-25"
+  "verified_at": "2026-12-26"
 }
