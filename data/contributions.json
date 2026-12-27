@@ -12,7 +12,7 @@
     {
       "name": "Tencent/teamai-cli",
       "count": 11,
-      "stars": 6105
+      "stars": 6107
     },
     {
       "name": "ThalzeronLabs/ai-agent-starter",
@@ -22,7 +22,7 @@
     {
       "name": "assistant-ui/assistant-ui",
       "count": 9,
-      "stars": 13784
+      "stars": 13795
     },
     {
       "name": "langgenius/dify-official-plugins",
@@ -393,5 +393,5 @@
       "files": 10
     }
   ],
-  "verified_at": "2026-12-26"
+  "verified_at": "2026-12-27"
 }
