@@ -2,7 +2,7 @@
   "username": "embrace897",
   "visibility": "public",
   "scope": "is:pr is:merged is:public author:embrace897 -user:embrace897",
-  "total": 39,
+  "total": 40,
   "repos": [
     {
       "name": "Pactlane/monorepo",
@@ -12,7 +12,7 @@
     {
       "name": "Tencent/teamai-cli",
       "count": 11,
-      "stars": 6111
+      "stars": 6112
     },
     {
       "name": "ThalzeronLabs/ai-agent-starter",
@@ -22,12 +22,12 @@
     {
       "name": "assistant-ui/assistant-ui",
       "count": 9,
-      "stars": 13810
+      "stars": 13826
     },
     {
       "name": "langgenius/dify-official-plugins",
-      "count": 9,
-      "stars": 646
+      "count": 10,
+      "stars": 647
     },
     {
       "name": "microsoft/vscode-docs",
@@ -357,6 +357,15 @@
       "files": 5
     },
     {
+      "repo": "langgenius/dify-official-plugins",
+      "title": "fix(general_chunk): fall back to literal delimiter on malformed escape sequences",
+      "url": "https://github.com/langgenius/dify-official-plugins/pull/4541",
+      "merged_at": "2026-12-28T12:09:49Z",
+      "additions": 52,
+      "deletions": 2,
+      "files": 3
+    },
+    {
       "repo": "microsoft/vscode-docs",
       "title": "Fix typo in subsessions release notes",
       "url": "https://github.com/microsoft/vscode-docs/pull/10541",
@@ -393,5 +402,5 @@
       "files": 10
     }
   ],
-  "verified_at": "2026-12-28"
+  "verified_at": "2026-12-29"
 }

@@ -4,9 +4,9 @@
 <!-- REFRESH:BEGIN -->
 [![每日自动刷新](https://github.com/embrace897/embrace897/actions/workflows/update-contributions.yml/badge.svg?branch=main)](https://github.com/embrace897/embrace897/actions/workflows/update-contributions.yml)
 
-最近刷新（北京时间）：**2026-12-28 19:49:45** · [查看本次运行](https://github.com/embrace897/embrace897/actions/runs/52288694931)
+最近刷新（北京时间）：**2026-12-29 19:17:40** · [查看本次运行](https://github.com/embrace897/embrace897/actions/runs/52508986580)
 
-最近数据变更：**2026-12-28** · 计划每天 **11:23** 自动核实
+最近数据变更：**2026-12-29** · 计划每天 **11:23** 自动核实
 <!-- REFRESH:END -->
 
 [公开贡献](#公开贡献) · [代表性修复](#代表性修复) · [最近合并](#最近合并) · [学习记录](./docs/software-engineering-reflection.md)
@@ -22,10 +22,10 @@
 
 | 仓库 | 已合并 PR | 仓库 Stars |
 | --- | ---: | ---: |
-| [assistant-ui/assistant-ui](https://github.com/assistant-ui/assistant-ui) | 9 | 13,810 |
+| [assistant-ui/assistant-ui](https://github.com/assistant-ui/assistant-ui) | 9 | 13,826 |
 | [microsoft/vscode-docs](https://github.com/microsoft/vscode-docs) | 1 | 6,728 |
-| [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | 11 | 6,111 |
-| [langgenius/dify-official-plugins](https://github.com/langgenius/dify-official-plugins) | 9 | 646 |
+| [Tencent/teamai-cli](https://github.com/Tencent/teamai-cli) | 11 | 6,112 |
+| [langgenius/dify-official-plugins](https://github.com/langgenius/dify-official-plugins) | 10 | 647 |
 | [openclaw/cookbook](https://github.com/openclaw/cookbook) | 3 | 40 |
 | [Pactlane/monorepo](https://github.com/Pactlane/monorepo) | 1 | 0 |
 | [ThalzeronLabs/ai-agent-starter](https://github.com/ThalzeronLabs/ai-agent-starter) | 5 | 0 |
@@ -50,6 +50,7 @@ Durable 示例中的线程读取卡住时，会阻塞历史加载。为单次读
 
 | 合并（UTC+8） | 仓库 | PR | 类型 | 增 / 删 | 文件 |
 | --- | --- | --- | --- | ---: | ---: |
+| 2026-12-28 | langgenius/dify-official-plugins | [#4541 · fix(general_chunk): fall back to literal delimiter on malformed escape sequences](https://github.com/langgenius/dify-official-plugins/pull/4541) | `修复` | +52 / −2 | 3 |
 | 2026-12-25 | assistant-ui/assistant-ui | [#11632 · fix(react-langgraph): consumes removals across updates and history](https://github.com/assistant-ui/assistant-ui/pull/11632) | `修复` | +448 / −54 | 5 |
 | 2026-12-23 | assistant-ui/assistant-ui | [#11556 · fix(react-pi): prevents orphan dialog events and unsafe timeouts](https://github.com/assistant-ui/assistant-ui/pull/11556) | `修复` | +91 / −12 | 4 |
 | 2026-12-23 | assistant-ui/assistant-ui | [#11569 · fix(react-pi): clears reconnect timers on stream close](https://github.com/assistant-ui/assistant-ui/pull/11569) | `修复` | +92 / −4 | 3 |
@@ -57,10 +58,9 @@ Durable 示例中的线程读取卡住时，会阻塞历史加载。为单次读
 | 2026-12-22 | langgenius/dify-official-plugins | [#4492 · fix(bedrock): avoid empty think tags and strip think blocks in Converse history](https://github.com/langgenius/dify-official-plugins/pull/4492) | `修复` | +297 / −92 | 5 |
 | 2026-12-22 | langgenius/dify-official-plugins | [#4446 · fix(bedrock): guard predefined Claude 4.6+ prefill and forward json_schema](https://github.com/langgenius/dify-official-plugins/pull/4446) | `修复` | +315 / −170 | 4 |
 | 2026-12-18 | langgenius/dify-official-plugins | [#4478 · fix(chart): stop on empty data and handle invalid numeric input](https://github.com/langgenius/dify-official-plugins/pull/4478) | `修复` | +99 / −19 | 5 |
-| 2026-12-17 | assistant-ui/assistant-ui | [#11343 · fix(with-pydantic-ai-durable): binds leases and guards fake Cloud errors](https://github.com/assistant-ui/assistant-ui/pull/11343) | `修复` | +53 / −24 | 1 |
 
 <details>
-<summary>展开全部 39 个已合并 PR</summary>
+<summary>展开全部 40 个已合并 PR</summary>
 
 | 合并（UTC+8） | 仓库 | PR | 类型 | 增 / 删 | 文件 |
 | --- | --- | --- | --- | ---: | ---: |
@@ -94,6 +94,7 @@ Durable 示例中的线程读取卡住时，会阻塞历史加载。为单次读
 | 2026-12-18 | langgenius/dify-official-plugins | [#4478 · fix(chart): stop on empty data and handle invalid numeric input](https://github.com/langgenius/dify-official-plugins/pull/4478) | `修复` | +99 / −19 | 5 |
 | 2026-12-22 | langgenius/dify-official-plugins | [#4446 · fix(bedrock): guard predefined Claude 4.6+ prefill and forward json_schema](https://github.com/langgenius/dify-official-plugins/pull/4446) | `修复` | +315 / −170 | 4 |
 | 2026-12-22 | langgenius/dify-official-plugins | [#4492 · fix(bedrock): avoid empty think tags and strip think blocks in Converse history](https://github.com/langgenius/dify-official-plugins/pull/4492) | `修复` | +297 / −92 | 5 |
+| 2026-12-28 | langgenius/dify-official-plugins | [#4541 · fix(general_chunk): fall back to literal delimiter on malformed escape sequences](https://github.com/langgenius/dify-official-plugins/pull/4541) | `修复` | +52 / −2 | 3 |
 | 2026-11-05 | openclaw/cookbook | [#22 · fix: handle circular arrays in example output redaction](https://github.com/openclaw/cookbook/pull/22) | `修复` | +382 / −363 | 13 |
 | 2026-11-14 | openclaw/cookbook | [#24 · fix: preserve prompt text in pnpm example commands](https://github.com/openclaw/cookbook/pull/24) | `修复` | +19 / −17 | 8 |
 | 2026-11-21 | openclaw/cookbook | [#26 · fix(workbench): show run request failures](https://github.com/openclaw/cookbook/pull/26) | `修复` | +457 / −179 | 10 |
@@ -109,7 +110,7 @@ Durable 示例中的线程读取卡住时，会阻塞历史加载。为单次读
 <details>
 <summary>数据与贡献说明</summary>
 
-每日北京时间 11:23 由 GitHub Actions 自动核实，最近一次数据变更为 2026-12-28。统计数据未变时保留数据变更日期，每次成功核实都会更新主页刷新时间。查询为 `is:pr is:merged is:public author:embrace897 -user:embrace897`，逐仓库核实计数。按账号命名空间排除本人名下仓库，组织归属未经判定。Stars 反映仓库关注度，行数为 PR 差异总量。类型依据 PR 标题及文档仓库分类。代表性修复根据原 PR 说明整理，部分贡献使用 AI 辅助实现与验证。
+每日北京时间 11:23 由 GitHub Actions 自动核实，最近一次数据变更为 2026-12-29。统计数据未变时保留数据变更日期，每次成功核实都会更新主页刷新时间。查询为 `is:pr is:merged is:public author:embrace897 -user:embrace897`，逐仓库核实计数。按账号命名空间排除本人名下仓库，组织归属未经判定。Stars 反映仓库关注度，行数为 PR 差异总量。类型依据 PR 标题及文档仓库分类。代表性修复根据原 PR 说明整理，部分贡献使用 AI 辅助实现与验证。
 
 [查看刷新记录](https://github.com/embrace897/embrace897/actions/workflows/update-contributions.yml)
 
