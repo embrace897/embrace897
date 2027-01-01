@@ -2,8 +2,13 @@
   "username": "embrace897",
   "visibility": "public",
   "scope": "is:pr is:merged is:public author:embrace897 -user:embrace897",
-  "total": 40,
+  "total": 41,
   "repos": [
+    {
+      "name": "MervinPraison/PraisonAI",
+      "count": 1,
+      "stars": 10671
+    },
     {
       "name": "Pactlane/monorepo",
       "count": 1,
@@ -12,7 +17,7 @@
     {
       "name": "Tencent/teamai-cli",
       "count": 11,
-      "stars": 6119
+      "stars": 6120
     },
     {
       "name": "ThalzeronLabs/ai-agent-starter",
@@ -22,7 +27,7 @@
     {
       "name": "assistant-ui/assistant-ui",
       "count": 9,
-      "stars": 13855
+      "stars": 13861
     },
     {
       "name": "langgenius/dify-official-plugins",
@@ -41,6 +46,15 @@
     }
   ],
   "prs": [
+    {
+      "repo": "MervinPraison/PraisonAI",
+      "title": "fix(ts): preserve numeric periods in sentence chunks",
+      "url": "https://github.com/MervinPraison/PraisonAI/pull/8921",
+      "merged_at": "2026-12-31T13:17:47Z",
+      "additions": 15,
+      "deletions": 1,
+      "files": 2
+    },
     {
       "repo": "Pactlane/monorepo",
       "title": "feat(web): add skip-to-content link",
@@ -402,5 +416,5 @@
       "files": 10
     }
   ],
-  "verified_at": "2026-12-31"
+  "verified_at": "2027-01-01"
 }
