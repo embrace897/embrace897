@@ -2,12 +2,12 @@
   "username": "embrace897",
   "visibility": "public",
   "scope": "is:pr is:merged is:public author:embrace897 -user:embrace897",
-  "total": 41,
+  "total": 43,
   "repos": [
     {
       "name": "MervinPraison/PraisonAI",
-      "count": 1,
-      "stars": 10671
+      "count": 2,
+      "stars": 10685
     },
     {
       "name": "Pactlane/monorepo",
@@ -15,9 +15,14 @@
       "stars": 0
     },
     {
+      "name": "RayenMlayeh/gsearch",
+      "count": 1,
+      "stars": 11
+    },
+    {
       "name": "Tencent/teamai-cli",
       "count": 11,
-      "stars": 6120
+      "stars": 6121
     },
     {
       "name": "ThalzeronLabs/ai-agent-starter",
@@ -27,7 +32,7 @@
     {
       "name": "assistant-ui/assistant-ui",
       "count": 9,
-      "stars": 13861
+      "stars": 13868
     },
     {
       "name": "langgenius/dify-official-plugins",
@@ -56,6 +61,15 @@
       "files": 2
     },
     {
+      "repo": "MervinPraison/PraisonAI",
+      "title": "fix(ts): return early without calling rerank providers on empty documents",
+      "url": "https://github.com/MervinPraison/PraisonAI/pull/9132",
+      "merged_at": "2027-01-01T21:29:02Z",
+      "additions": 27,
+      "deletions": 5,
+      "files": 2
+    },
+    {
       "repo": "Pactlane/monorepo",
       "title": "feat(web): add skip-to-content link",
       "url": "https://github.com/Pactlane/monorepo/pull/205",
@@ -63,6 +77,15 @@
       "additions": 7,
       "deletions": 1,
       "files": 1
+    },
+    {
+      "repo": "RayenMlayeh/gsearch",
+      "title": "fix: list saved queries when an offline fixture is missing",
+      "url": "https://github.com/RayenMlayeh/gsearch/pull/10",
+      "merged_at": "2027-01-01T17:53:31Z",
+      "additions": 11,
+      "deletions": 1,
+      "files": 2
     },
     {
       "repo": "Tencent/teamai-cli",
@@ -416,5 +439,5 @@
       "files": 10
     }
   ],
-  "verified_at": "2027-01-01"
+  "verified_at": "2027-01-02"
 }
